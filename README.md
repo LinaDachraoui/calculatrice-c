@@ -22,7 +22,3 @@ Projet réalisé individuellement.
 - Langage C
 - Git
 - GitHub
-
-## Auteur
-
-Projet réalisé individuellement.
